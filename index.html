@@ -373,9 +373,10 @@
         </div>
       </div>
 
-      <div class="micro-footer font-mono">© 2026 Göktuğ Saylam</div>
+      <div class="micro-footer font-mono">© <span id="year">2026</span> Göktuğ Saylam</div>
     </div>
   </main>
 
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
