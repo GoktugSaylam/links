@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Göktuğ Saylam — Website, email, and social profiles." />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="canonical" href="https://links.goktugsaylam.com/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://links.goktugsaylam.com/" />
   <meta property="og:title" content="Göktuğ Saylam — Socials" />
   <meta property="og:description" content="Göktuğ Saylam — Website, social profiles, and contact." />
   <title>Göktuğ Saylam — Socials</title>
@@ -19,6 +24,31 @@
       if (mq && mq.addEventListener) mq.addEventListener("change", syncFavicon);
     })();
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://links.goktugsaylam.com/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Göktuğ Saylam",
+      "alternateName": "Goktug Saylam",
+      "url": "https://goktugsaylam.com/",
+      "email": "mailto:contact@goktugsaylam.com",
+      "sameAs": [
+        "https://goktugsaylam.com/",
+        "https://www.linkedin.com/in/goktugsaylam/",
+        "https://github.com/GoktugSaylam",
+        "https://instagram.com/goktugsaylam",
+        "https://x.com/saylamgoktug",
+        "https://itch.io/profile/goktugsaylam",
+        "https://reddit.com/user/GoktugSaylam",
+        "https://bsky.app/profile/goktugsaylam.com",
+        "https://t.me/goktugsaylam"
+      ]
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -29,7 +59,7 @@
       --surface-hover: #20232a;
       --accent: #ffffff;
       --text: #f5f5f5;
-      --muted: rgba(255, 255, 255, 0.48);
+      --muted: rgba(255, 255, 255, 0.56);
     }
 
     * { box-sizing: border-box; }
@@ -59,6 +89,21 @@
     }
 
     a { color: inherit; text-decoration: none; }
+    button {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid rgba(255, 255, 255, 0.72);
+      outline-offset: 2px;
+    }
 
     .page {
       min-height: 100vh;
@@ -117,6 +162,42 @@
       gap: 10px;
     }
 
+    .btn-split {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-split .btn-link {
+      flex: 1;
+      min-width: 0;
+    }
+    .btn-icon-action {
+      width: 50px;
+      height: 50px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background-color: var(--surface);
+      color: rgba(255, 255, 255, 0.56);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    }
+    .btn-icon-action:hover {
+      background-color: var(--surface-hover);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+    .btn-icon-action.copied {
+      color: #ffffff;
+    }
+    .btn-icon-action svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+
     .btn-link {
       width: 100%;
       height: 50px;
@@ -146,7 +227,7 @@
     .btn-primary .icon,
     .btn-primary .handle,
     .btn-primary .arrow {
-      color: rgba(11, 12, 14, 0.62);
+      color: rgba(11, 12, 14, 0.68);
     }
     .btn-primary:hover .icon,
     .btn-primary:hover .handle,
@@ -163,7 +244,7 @@
     .icon {
       width: 17px;
       height: 17px;
-      color: rgba(255, 255, 255, 0.56);
+      color: rgba(255, 255, 255, 0.6);
       flex-shrink: 0;
       transition: color 0.18s ease;
     }
@@ -185,18 +266,18 @@
     }
     .handle {
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.42);
+      color: rgba(255, 255, 255, 0.56);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       transition: color 0.18s ease;
     }
     .btn-link:not(.btn-primary):hover .handle {
-      color: rgba(255, 255, 255, 0.72);
+      color: rgba(255, 255, 255, 0.84);
     }
     .arrow {
       font-size: 13px;
-      color: rgba(255, 255, 255, 0.3);
+      color: rgba(255, 255, 255, 0.42);
       transition: color 0.18s ease, transform 0.18s ease;
       flex-shrink: 0;
     }
@@ -241,7 +322,7 @@
     .mini-handle {
       font-size: 11px;
       line-height: 1.2;
-      color: rgba(255, 255, 255, 0.42);
+      color: rgba(255, 255, 255, 0.56);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -249,14 +330,176 @@
       transition: color 0.18s ease;
     }
     .btn-mini:hover .mini-handle {
-      color: rgba(255, 255, 255, 0.72);
+      color: rgba(255, 255, 255, 0.84);
     }
 
     .micro-footer {
       margin-top: 28px;
       font-size: 11.5px;
-      color: rgba(255, 255, 255, 0.28);
+      color: rgba(255, 255, 255, 0.48);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .footer-sep {
+      color: rgba(255, 255, 255, 0.24);
+    }
+    .footer-qr-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.56);
+      padding: 3px 6px;
+      margin: -3px -6px;
+      border-radius: 6px;
+      transition: color 0.18s ease, background-color 0.18s ease;
+    }
+    .footer-qr-btn:hover {
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.06);
+    }
+    .footer-qr-btn svg {
+      width: 13px;
+      height: 13px;
+      display: block;
+    }
+
+    /* QR MODAL */
+    .qr-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background-color: rgba(8, 9, 11, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .qr-modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .qr-panel {
+      position: relative;
+      width: 100%;
+      max-width: 312px;
+      background-color: #131519;
+      border-radius: 16px;
+      padding: 22px 22px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       text-align: center;
+      transform: translateY(8px) scale(0.98);
+      transition: transform 0.22s ease;
+    }
+    .qr-modal.open .qr-panel {
+      transform: translateY(0) scale(1);
+    }
+    .qr-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      color: rgba(255, 255, 255, 0.56);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+    .qr-close:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+    .qr-close svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+    .qr-frame {
+      margin-top: 12px;
+      width: 212px;
+      height: 212px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .qr-frame svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .qr-title {
+      margin: 16px 0 0;
+      font-size: 20px;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+    .qr-url {
+      margin: 5px 0 0;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.56);
+    }
+    .qr-copy-btn {
+      margin-top: 16px;
+      width: 100%;
+      height: 40px;
+      border-radius: 10px;
+      background-color: #1f2229;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 13px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+    .qr-copy-btn:hover {
+      background-color: #ffffff;
+      color: #0b0c0e;
+    }
+    .qr-copy-btn svg {
+      width: 14px;
+      height: 14px;
+      display: block;
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 120;
+      transform: translate(-50%, 10px);
+      background-color: #181a1f;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 12px;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
     }
 
     @media (max-width: 580px) {
@@ -267,6 +510,19 @@
       .handle,
       .mini-handle { font-size: 11.5px; }
       .btn-mini .btn-left { gap: 12px; }
+      .btn-split { gap: 8px; }
+      .btn-split .btn-link { padding: 0 12px; gap: 8px; }
+      .btn-split .btn-left { gap: 9px; }
+      .btn-split .btn-right { gap: 6px; }
+      .btn-split .handle { font-size: 10.5px; letter-spacing: -0.02em; }
+      .btn-icon-action { width: 44px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>
@@ -276,7 +532,7 @@
     <div class="card-col">
       <div class="profile">
         <div class="logo-box">
-          <img src="./assets/logo.png" alt="Göktuğ Saylam" />
+          <img src="./assets/logo.png" alt="Göktuğ Saylam" width="60" height="60" fetchpriority="high" />
         </div>
         <h1 class="profile-name font-editorial">Göktuğ Saylam</h1>
         <p class="profile-meta font-mono">@goktugsaylam · Ankara, Türkiye</p>
@@ -285,121 +541,248 @@
       <div class="stack">
         <a href="https://goktugsaylam.com" target="_blank" rel="noopener noreferrer" class="btn-link btn-primary">
           <span class="btn-left">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19Z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19Z"/></svg>
             <span class="label">Website</span>
           </span>
           <span class="btn-right">
             <span class="handle font-mono">goktugsaylam.com</span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </span>
         </a>
 
-        <a href="mailto:contact@goktugsaylam.com" class="btn-link">
-          <span class="btn-left">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
-            <span class="label">Email</span>
-          </span>
-          <span class="btn-right">
-            <span class="handle font-mono">contact@goktugsaylam.com</span>
-            <span class="arrow">↗</span>
-          </span>
-        </a>
+        <div class="btn-split">
+          <a href="mailto:contact@goktugsaylam.com" class="btn-link">
+            <span class="btn-left">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <span class="label">Email</span>
+            </span>
+            <span class="btn-right">
+              <span class="handle font-mono">contact@goktugsaylam.com</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </span>
+          </a>
+          <button type="button" id="copy-email-btn" class="btn-icon-action" aria-label="Copy email address" title="Copy email">
+            <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;"><path d="M5 13l4 4L19 7"/></svg>
+          </button>
+        </div>
 
         <a href="https://www.linkedin.com/in/goktugsaylam/" target="_blank" rel="noopener noreferrer" class="btn-link">
           <span class="btn-left">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg>
             <span class="label">LinkedIn</span>
           </span>
           <span class="btn-right">
             <span class="handle font-mono">in/goktugsaylam</span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </span>
         </a>
 
         <a href="https://github.com/GoktugSaylam" target="_blank" rel="noopener noreferrer" class="btn-link">
           <span class="btn-left">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.5 1.4-4.5-2.4-6-3m12 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V22"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.4-6-3m12 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V22"/></svg>
             <span class="label">GitHub</span>
           </span>
           <span class="btn-right">
             <span class="handle font-mono">@GoktugSaylam</span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </span>
         </a>
 
         <div class="mini-grid">
           <a href="https://instagram.com/goktugsaylam" target="_blank" rel="noopener noreferrer" class="btn-link btn-mini">
             <span class="btn-left">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
               <span class="mini-text">
                 <span class="label">Instagram</span>
                 <span class="mini-handle font-mono">@goktugsaylam</span>
               </span>
             </span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
 
           <a href="https://x.com/saylamgoktug" target="_blank" rel="noopener noreferrer" class="btn-link btn-mini">
             <span class="btn-left">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4 4 20"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16"/><path d="M20 4 4 20"/></svg>
               <span class="mini-text">
                 <span class="label">X</span>
                 <span class="mini-handle font-mono">@saylamgoktug</span>
               </span>
             </span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
 
           <a href="https://itch.io/profile/goktugsaylam" target="_blank" rel="noopener noreferrer" class="btn-link btn-mini">
             <span class="btn-left">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5 3 9.5a2.5 2.5 0 0 0 4.5 1.4 2.5 2.5 0 0 0 4.5 0 2.5 2.5 0 0 0 4.5 0A2.5 2.5 0 0 0 21 9.5l-1.5-4H4.5Z"/><path d="M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/><path d="M9.5 15.5h5"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 5.5 3 9.5a2.5 2.5 0 0 0 4.5 1.4 2.5 2.5 0 0 0 4.5 0 2.5 2.5 0 0 0 4.5 0A2.5 2.5 0 0 0 21 9.5l-1.5-4H4.5Z"/><path d="M5 12v6.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12"/><path d="M9.5 15.5h5"/></svg>
               <span class="mini-text">
                 <span class="label">Itch.io</span>
                 <span class="mini-handle font-mono">goktugsaylam</span>
               </span>
             </span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
 
           <a href="https://reddit.com/user/GoktugSaylam" target="_blank" rel="noopener noreferrer" class="btn-link btn-mini">
             <span class="btn-left">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="6.5"/><path d="M12 7.5 13.5 3.5l3.5.8"/><circle cx="18" cy="4.5" r="1"/><circle cx="9.5" cy="13.5" r="0.7" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13.5" r="0.7" fill="currentColor" stroke="none"/><path d="M9.5 16.5c1.5 1 3.5 1 5 0"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="6.5"/><path d="M12 7.5 13.5 3.5l3.5.8"/><circle cx="18" cy="4.5" r="1"/><circle cx="9.5" cy="13.5" r="0.7" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13.5" r="0.7" fill="currentColor" stroke="none"/><path d="M9.5 16.5c1.5 1 3.5 1 5 0"/></svg>
               <span class="mini-text">
                 <span class="label">Reddit</span>
                 <span class="mini-handle font-mono">u/GoktugSaylam</span>
               </span>
             </span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
 
           <a href="https://bsky.app/profile/goktugsaylam.com" target="_blank" rel="noopener noreferrer" class="btn-link btn-mini">
             <span class="btn-left">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.5C9.8 7.5 6.3 5 4.2 6.2c-1.4.8-1 3.8-.5 5.4.6 1.8 2 2.4 3.5 2.2-1.8.4-2.8 1.8-1.6 3.5 1.3 1.8 4.4 1.1 6.4-2.3 2 3.4 5.1 4.1 6.4 2.3 1.2-1.7.2-3.1-1.6-3.5 1.5.2 2.9-.4 3.5-2.2.5-1.6.9-4.6-.5-5.4-2.1-1.2-5.6 1.3-7.8 5.3Z"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 11.5C9.8 7.5 6.3 5 4.2 6.2c-1.4.8-1 3.8-.5 5.4.6 1.8 2 2.4 3.5 2.2-1.8.4-2.8 1.8-1.6 3.5 1.3 1.8 4.4 1.1 6.4-2.3 2 3.4 5.1 4.1 6.4 2.3 1.2-1.7.2-3.1-1.6-3.5 1.5.2 2.9-.4 3.5-2.2.5-1.6.9-4.6-.5-5.4-2.1-1.2-5.6 1.3-7.8 5.3Z"/></svg>
               <span class="mini-text">
                 <span class="label">Bluesky</span>
                 <span class="mini-handle font-mono">@goktugsaylam.com</span>
               </span>
             </span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
 
           <a href="https://t.me/goktugsaylam" target="_blank" rel="noopener noreferrer" class="btn-link btn-mini">
             <span class="btn-left">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4.5 3.5 11.5l5.5 2 2 5.5 3-3.5 4.5 3.5L21 4.5Z"/><path d="m9 13.5 12-9"/></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4.5 3.5 11.5l5.5 2 2 5.5 3-3.5 4.5 3.5L21 4.5Z"/><path d="m9 13.5 12-9"/></svg>
               <span class="mini-text">
                 <span class="label">Telegram</span>
                 <span class="mini-handle font-mono">@goktugsaylam</span>
               </span>
             </span>
-            <span class="arrow">↗</span>
+            <span class="arrow" aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
 
-      <div class="micro-footer font-mono">© <span id="year">2026</span> Göktuğ Saylam</div>
+      <footer class="micro-footer font-mono">
+        <span>© <span id="year">2026</span> Göktuğ Saylam</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" id="qr-open-btn" class="footer-qr-btn font-mono" aria-label="Show QR code">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1"/>
+            <rect x="14" y="3.5" width="6.5" height="6.5" rx="1"/>
+            <rect x="3.5" y="14" width="6.5" height="6.5" rx="1"/>
+            <path d="M14 14h2.5v2.5H14zM18.5 14h2M20.5 16.5v4M14 19.5h3.5"/>
+          </svg>
+          <span>QR</span>
+        </button>
+      </footer>
     </div>
   </main>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <div id="qr-modal" class="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-title" aria-hidden="true">
+    <div class="qr-panel">
+      <button type="button" id="qr-close-btn" class="qr-close" aria-label="Close QR modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="qr-frame">
+        <svg viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="QR code for links.goktugsaylam.com">
+          <rect width="37" height="37" fill="#ffffff"/>
+          <path fill="#0b0c0e" d="M4 4h7v1h-7zM15 4h1v1h-1zM19 4h3v1h-3zM23 4h2v1h-2zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h3v1h-3zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h3v1h-3zM20 7h2v1h-2zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM15 8h5v1h-5zM21 8h4v1h-4zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM16 9h5v1h-5zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM12 11h3v1h-3zM16 11h2v1h-2zM19 11h1v1h-1zM22 11h2v1h-2zM4 12h1v1h-1zM6 12h5v1h-5zM13 12h1v1h-1zM15 12h2v1h-2zM18 12h2v1h-2zM21 12h1v1h-1zM24 12h1v1h-1zM26 12h5v1h-5zM5 13h1v1h-1zM9 13h1v1h-1zM12 13h3v1h-3zM19 13h2v1h-2zM22 13h3v1h-3zM26 13h3v1h-3zM32 13h1v1h-1zM6 14h2v1h-2zM10 14h1v1h-1zM12 14h2v1h-2zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h1v1h-1zM4 15h1v1h-1zM7 15h2v1h-2zM11 15h1v1h-1zM15 15h2v1h-2zM18 15h1v1h-1zM20 15h1v1h-1zM23 15h2v1h-2zM26 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM4 16h2v1h-2zM7 16h4v1h-4zM12 16h1v1h-1zM14 16h2v1h-2zM20 16h2v1h-2zM25 16h1v1h-1zM29 16h2v1h-2zM5 17h1v1h-1zM8 17h2v1h-2zM12 17h1v1h-1zM15 17h1v1h-1zM17 17h3v1h-3zM21 17h8v1h-8zM32 17h1v1h-1zM5 18h1v1h-1zM8 18h3v1h-3zM17 18h4v1h-4zM24 18h1v1h-1zM26 18h1v1h-1zM29 18h2v1h-2zM4 19h1v1h-1zM7 19h1v1h-1zM11 19h2v1h-2zM14 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM24 19h4v1h-4zM31 19h1v1h-1zM6 20h2v1h-2zM10 20h1v1h-1zM14 20h1v1h-1zM18 20h2v1h-2zM21 20h2v1h-2zM24 20h1v1h-1zM29 20h2v1h-2zM4 21h1v1h-1zM6 21h4v1h-4zM11 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM19 21h10v1h-10zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h1v1h-1zM21 22h1v1h-1zM27 22h2v1h-2zM30 22h1v1h-1zM4 23h1v1h-1zM8 23h1v1h-1zM11 23h2v1h-2zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM22 23h1v1h-1zM24 23h1v1h-1zM26 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM7 24h6v1h-6zM15 24h1v1h-1zM21 24h1v1h-1zM24 24h5v1h-5zM30 24h3v1h-3zM12 25h2v1h-2zM15 25h5v1h-5zM22 25h3v1h-3zM28 25h5v1h-5zM4 26h7v1h-7zM13 26h1v1h-1zM15 26h1v1h-1zM17 26h8v1h-8zM26 26h1v1h-1zM28 26h3v1h-3zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h2v1h-2zM16 27h2v1h-2zM20 27h1v1h-1zM23 27h2v1h-2zM28 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM12 28h4v1h-4zM18 28h1v1h-1zM21 28h1v1h-1zM24 28h5v1h-5zM30 28h1v1h-1zM32 28h1v1h-1zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h1v1h-1zM14 29h1v1h-1zM17 29h1v1h-1zM21 29h4v1h-4zM29 29h2v1h-2zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h2v1h-2zM17 30h5v1h-5zM24 30h8v1h-8zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h7v1h-7zM24 31h1v1h-1zM26 31h1v1h-1zM28 31h2v1h-2zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h1v1h-1zM14 32h5v1h-5zM21 32h1v1h-1zM23 32h1v1h-1zM26 32h2v1h-2zM30 32h1v1h-1z"/>
+        </svg>
+      </div>
+      <h2 id="qr-title" class="qr-title font-editorial">Göktuğ Saylam</h2>
+      <p class="qr-url font-mono">links.goktugsaylam.com</p>
+      <button type="button" id="qr-copy-btn" class="qr-copy-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span>Copy link</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast font-mono" role="status" aria-live="polite"></div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        el.classList.remove("show");
+      }, 2000);
+    }
+
+    function copyText(text, onDone) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onDone).catch(function () { fallbackCopy(text, onDone); });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function fallbackCopy(text, onDone) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      onDone();
+    }
+
+    var copyEmailBtn = document.getElementById("copy-email-btn");
+    var copyResetTimer = null;
+    copyEmailBtn.addEventListener("click", function () {
+      copyText("contact@goktugsaylam.com", function () {
+        var copySvg = copyEmailBtn.querySelector(".copy-icon");
+        var checkSvg = copyEmailBtn.querySelector(".check-icon");
+        copySvg.style.display = "none";
+        checkSvg.style.display = "block";
+        copyEmailBtn.classList.add("copied");
+        showToast("Copied: contact@goktugsaylam.com");
+        clearTimeout(copyResetTimer);
+        copyResetTimer = setTimeout(function () {
+          copySvg.style.display = "block";
+          checkSvg.style.display = "none";
+          copyEmailBtn.classList.remove("copied");
+        }, 1800);
+      });
+    });
+
+    var qrModal = document.getElementById("qr-modal");
+    var qrOpenBtn = document.getElementById("qr-open-btn");
+    var qrCloseBtn = document.getElementById("qr-close-btn");
+    var qrCopyBtn = document.getElementById("qr-copy-btn");
+
+    function openQr() {
+      qrModal.classList.add("open");
+      qrModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      qrCloseBtn.focus();
+    }
+
+    function closeQr() {
+      if (!qrModal.classList.contains("open")) return;
+      qrModal.classList.remove("open");
+      qrModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      qrOpenBtn.focus();
+    }
+
+    qrOpenBtn.addEventListener("click", openQr);
+    qrCloseBtn.addEventListener("click", closeQr);
+    qrModal.addEventListener("click", function (e) {
+      if (e.target === qrModal) closeQr();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeQr();
+    });
+    qrCopyBtn.addEventListener("click", function () {
+      copyText("https://links.goktugsaylam.com/", function () {
+        showToast("Copied: links.goktugsaylam.com");
+      });
+    });
+  </script>
 </body>
 </html>
